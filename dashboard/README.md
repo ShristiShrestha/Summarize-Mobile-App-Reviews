@@ -5,7 +5,7 @@ An interactive, accessible dashboard for this project's supplementary data (`dat
 App Store reviews of 8 apps; GPT-4 summaries from the Vanilla, CoD and CoDr prompts; a hybrid TF·IDF baseline; CoDr summaries from Gemini 1.5 Flash and Llama 3.1 70B; entity density, GPT-based readability scores and a 48-form user study.
 
 **Local URL:** http://localhost:8601/ (fixed port, always reused)
-**Published URL (after setup):** `https://<github-user>.github.io/<repo-name>/` (see [DEPLOY.md](DEPLOY.md))
+**Published URL:** https://shristishrestha.github.io/Summarize-Mobile-App-Reviews/ (see [DEPLOY.md](DEPLOY.md))
 
 ## Sections
 
