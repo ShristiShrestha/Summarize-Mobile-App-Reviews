@@ -4,7 +4,7 @@ name: Deploy dashboard to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [dashboard]   # the Pages site is built from the dashboard branch only; main is not deployed
     paths:
       - "dashboard/**"
       - "data/**"
